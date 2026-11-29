@@ -1,30 +1,30 @@
 {
-  "date": "2026-11-28",
-  "index": 97,
+  "date": "2026-11-29",
+  "index": 98,
   "song": {
-    "id": 98,
-    "slug": "angele-balance-ton-quoi",
-    "title": "Balance ton quoi",
-    "artist": "Angèle",
-    "year": 2019,
+    "id": 99,
+    "slug": "clara-luciani-la-grenade",
+    "title": "La grenade",
+    "artist": "Clara Luciani",
+    "year": 2017,
     "genre": "Chanson contemporaine",
-    "story": "Balance ton quoi invites us into a world of sexism answered with wit, pop polish, and directness. Rather than treating the song as a museum piece, today’s note considers how its words, performance, and arrangement work together.",
-    "context": "Released in 2019, the recording belongs to a changing French-language music landscape. Its period details matter, but the emotional situation remains immediate enough to travel across generations.",
-    "listenFor": "Listen first to Angèle’s phrasing: where the voice presses forward, where it pauses, and how the accompaniment changes the emotional temperature. A second hearing often reveals the song’s careful balance between narrative and refrain.",
-    "legacy": "The song endures because its central idea—sexism answered with wit, pop polish, and directness—is specific enough to feel lived-in and open enough for new listeners to recognize themselves in it.",
+    "story": "La grenade invites us into a world of contained power expressed through a striking central image. Rather than treating the song as a museum piece, today’s note considers how its words, performance, and arrangement work together.",
+    "context": "Released in 2017, the recording belongs to a changing French-language music landscape. Its period details matter, but the emotional situation remains immediate enough to travel across generations.",
+    "listenFor": "Listen first to Clara Luciani’s phrasing: where the voice presses forward, where it pauses, and how the accompaniment changes the emotional temperature. A second hearing often reveals the song’s careful balance between narrative and refrain.",
+    "legacy": "The song endures because its central idea—contained power expressed through a striking central image—is specific enough to feel lived-in and open enough for new listeners to recognize themselves in it.",
     "links": {
-      "youtube": "https://www.youtube.com/results?search_query=Ang%C3%A8le%20Balance%20ton%20quoi%20official%20audio",
-      "spotify": "https://open.spotify.com/search/Ang%C3%A8le%20Balance%20ton%20quoi",
-      "appleMusic": "https://music.apple.com/us/search?term=Ang%C3%A8le%20Balance%20ton%20quoi"
+      "youtube": "https://www.youtube.com/results?search_query=Clara%20Luciani%20La%20grenade%20official%20audio",
+      "spotify": "https://open.spotify.com/search/Clara%20Luciani%20La%20grenade",
+      "appleMusic": "https://music.apple.com/us/search?term=Clara%20Luciani%20La%20grenade"
     },
     "sources": [
       {
         "label": "BnF Catalogue",
-        "url": "https://catalogue.bnf.fr/rechercher.do?motRecherche=Ang%C3%A8le%20Balance%20ton%20quoi&critereRecherche=0&depart=0&facetteModifiee=ok"
+        "url": "https://catalogue.bnf.fr/rechercher.do?motRecherche=Clara%20Luciani%20La%20grenade&critereRecherche=0&depart=0&facetteModifiee=ok"
       },
       {
         "label": "Discography search",
-        "url": "https://www.discogs.com/search/?q=Ang%C3%A8le%20Balance%20ton%20quoi&type=all"
+        "url": "https://www.discogs.com/search/?q=Clara%20Luciani%20La%20grenade&type=all"
       }
     ]
   }
