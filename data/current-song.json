@@ -1,30 +1,30 @@
 {
-  "date": "2026-11-29",
-  "index": 98,
+  "date": "2026-11-30",
+  "index": 99,
   "song": {
-    "id": 99,
-    "slug": "clara-luciani-la-grenade",
-    "title": "La grenade",
-    "artist": "Clara Luciani",
-    "year": 2017,
+    "id": 100,
+    "slug": "angele-feat-romeo-elvis-tout-oublier",
+    "title": "Tout oublier",
+    "artist": "Angèle feat. Roméo Elvis",
+    "year": 2018,
     "genre": "Chanson contemporaine",
-    "story": "La grenade invites us into a world of contained power expressed through a striking central image. Rather than treating the song as a museum piece, today’s note considers how its words, performance, and arrangement work together.",
-    "context": "Released in 2017, the recording belongs to a changing French-language music landscape. Its period details matter, but the emotional situation remains immediate enough to travel across generations.",
-    "listenFor": "Listen first to Clara Luciani’s phrasing: where the voice presses forward, where it pauses, and how the accompaniment changes the emotional temperature. A second hearing often reveals the song’s careful balance between narrative and refrain.",
-    "legacy": "The song endures because its central idea—contained power expressed through a striking central image—is specific enough to feel lived-in and open enough for new listeners to recognize themselves in it.",
+    "story": "Tout oublier invites us into a world of the pressure to be happy treated with playful skepticism. Rather than treating the song as a museum piece, today’s note considers how its words, performance, and arrangement work together.",
+    "context": "Released in 2018, the recording belongs to a changing French-language music landscape. Its period details matter, but the emotional situation remains immediate enough to travel across generations.",
+    "listenFor": "Listen first to Angèle feat. Roméo Elvis’s phrasing: where the voice presses forward, where it pauses, and how the accompaniment changes the emotional temperature. A second hearing often reveals the song’s careful balance between narrative and refrain.",
+    "legacy": "The song endures because its central idea—the pressure to be happy treated with playful skepticism—is specific enough to feel lived-in and open enough for new listeners to recognize themselves in it.",
     "links": {
-      "youtube": "https://www.youtube.com/results?search_query=Clara%20Luciani%20La%20grenade%20official%20audio",
-      "spotify": "https://open.spotify.com/search/Clara%20Luciani%20La%20grenade",
-      "appleMusic": "https://music.apple.com/us/search?term=Clara%20Luciani%20La%20grenade"
+      "youtube": "https://www.youtube.com/results?search_query=Ang%C3%A8le%20feat.%20Rom%C3%A9o%20Elvis%20Tout%20oublier%20official%20audio",
+      "spotify": "https://open.spotify.com/search/Ang%C3%A8le%20feat.%20Rom%C3%A9o%20Elvis%20Tout%20oublier",
+      "appleMusic": "https://music.apple.com/us/search?term=Ang%C3%A8le%20feat.%20Rom%C3%A9o%20Elvis%20Tout%20oublier"
     },
     "sources": [
       {
         "label": "BnF Catalogue",
-        "url": "https://catalogue.bnf.fr/rechercher.do?motRecherche=Clara%20Luciani%20La%20grenade&critereRecherche=0&depart=0&facetteModifiee=ok"
+        "url": "https://catalogue.bnf.fr/rechercher.do?motRecherche=Ang%C3%A8le%20feat.%20Rom%C3%A9o%20Elvis%20Tout%20oublier&critereRecherche=0&depart=0&facetteModifiee=ok"
       },
       {
         "label": "Discography search",
-        "url": "https://www.discogs.com/search/?q=Clara%20Luciani%20La%20grenade&type=all"
+        "url": "https://www.discogs.com/search/?q=Ang%C3%A8le%20feat.%20Rom%C3%A9o%20Elvis%20Tout%20oublier&type=all"
       }
     ]
   }
