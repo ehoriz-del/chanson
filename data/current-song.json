@@ -1,30 +1,30 @@
 {
-  "date": "2026-11-30",
-  "index": 99,
+  "date": "2026-12-02",
+  "index": 1,
   "song": {
-    "id": 100,
-    "slug": "angele-feat-romeo-elvis-tout-oublier",
-    "title": "Tout oublier",
-    "artist": "Angèle feat. Roméo Elvis",
-    "year": 2018,
-    "genre": "Chanson contemporaine",
-    "story": "Tout oublier invites us into a world of the pressure to be happy treated with playful skepticism. Rather than treating the song as a museum piece, today’s note considers how its words, performance, and arrangement work together.",
-    "context": "Released in 2018, the recording belongs to a changing French-language music landscape. Its period details matter, but the emotional situation remains immediate enough to travel across generations.",
-    "listenFor": "Listen first to Angèle feat. Roméo Elvis’s phrasing: where the voice presses forward, where it pauses, and how the accompaniment changes the emotional temperature. A second hearing often reveals the song’s careful balance between narrative and refrain.",
-    "legacy": "The song endures because its central idea—the pressure to be happy treated with playful skepticism—is specific enough to feel lived-in and open enough for new listeners to recognize themselves in it.",
+    "id": 2,
+    "slug": "jacques-brel-ne-me-quitte-pas",
+    "title": "Ne me quitte pas",
+    "artist": "Jacques Brel",
+    "year": 1959,
+    "genre": "Chanson classique",
+    "story": "Ne me quitte pas invites us into a world of devotion, humiliation, and theatrical intensity. Rather than treating the song as a museum piece, today’s note considers how its words, performance, and arrangement work together.",
+    "context": "Released in 1959, the recording belongs to a changing French-language music landscape. Its period details matter, but the emotional situation remains immediate enough to travel across generations.",
+    "listenFor": "Listen first to Jacques Brel’s phrasing: where the voice presses forward, where it pauses, and how the accompaniment changes the emotional temperature. A second hearing often reveals the song’s careful balance between narrative and refrain.",
+    "legacy": "The song endures because its central idea—devotion, humiliation, and theatrical intensity—is specific enough to feel lived-in and open enough for new listeners to recognize themselves in it.",
     "links": {
-      "youtube": "https://www.youtube.com/results?search_query=Ang%C3%A8le%20feat.%20Rom%C3%A9o%20Elvis%20Tout%20oublier%20official%20audio",
-      "spotify": "https://open.spotify.com/search/Ang%C3%A8le%20feat.%20Rom%C3%A9o%20Elvis%20Tout%20oublier",
-      "appleMusic": "https://music.apple.com/us/search?term=Ang%C3%A8le%20feat.%20Rom%C3%A9o%20Elvis%20Tout%20oublier"
+      "youtube": "https://www.youtube.com/results?search_query=Jacques%20Brel%20Ne%20me%20quitte%20pas%20official%20audio",
+      "spotify": "https://open.spotify.com/search/Jacques%20Brel%20Ne%20me%20quitte%20pas",
+      "appleMusic": "https://music.apple.com/us/search?term=Jacques%20Brel%20Ne%20me%20quitte%20pas"
     },
     "sources": [
       {
         "label": "BnF Catalogue",
-        "url": "https://catalogue.bnf.fr/rechercher.do?motRecherche=Ang%C3%A8le%20feat.%20Rom%C3%A9o%20Elvis%20Tout%20oublier&critereRecherche=0&depart=0&facetteModifiee=ok"
+        "url": "https://catalogue.bnf.fr/rechercher.do?motRecherche=Jacques%20Brel%20Ne%20me%20quitte%20pas&critereRecherche=0&depart=0&facetteModifiee=ok"
       },
       {
         "label": "Discography search",
-        "url": "https://www.discogs.com/search/?q=Ang%C3%A8le%20feat.%20Rom%C3%A9o%20Elvis%20Tout%20oublier&type=all"
+        "url": "https://www.discogs.com/search/?q=Jacques%20Brel%20Ne%20me%20quitte%20pas&type=all"
       }
     ]
   }
